@@ -11,6 +11,7 @@ The historical payment setup below is not launch approval. Public pages do not l
 ## Structure
 
 - `index.html` and the other root `.html` files are the public website pages.
+- Each page loads one combined stylesheet, `assets/css/bundle-<page>.css`. Edit the source files in `assets/css/` (and the per-page lists in `scripts/css-bundles.json`), then run `node scripts/build-css.cjs` and commit the regenerated bundles and HTML. Run with `--check` to detect drift.
 - `assets/css/style.css` contains the shared site styles.
 - `assets/css/layout.css` contains the former runtime layout rules; `page-*.css` holds page-specific styles and `usability.css` holds responsive/accessibility improvements. Layout is not injected by JavaScript.
 - `assets/js/script.js` contains shared navigation, WhatsApp enquiry, and form helpers.

@@ -94,3 +94,29 @@ function orderProduct(product){const input=document.getElementById('qty-'+produc
 
 
 document.addEventListener('keydown', function(event){if(event.key!=='Escape')return;const nav=document.querySelector('nav');const button=document.querySelector('.menu-toggle');if(nav&&button&&nav.classList.contains('open')){nav.classList.remove('open');button.setAttribute('aria-expanded','false');button.setAttribute('aria-label','Open menu');button.focus();}});
+
+// Pre-fill WhatsApp chats so visitors don't start from an empty message and
+// NeutrapH can see which page an enquiry came from. Links that already carry
+// their own ?text= (shop products) are left as they are.
+(function prefillWhatsApp(){
+  if (typeof document === 'undefined' || typeof document.querySelectorAll !== 'function' || typeof location === 'undefined') return;
+  const page = (location.pathname.split('/').pop() || 'index.html').replace(/\.html$/, '') || 'index';
+  const topics = {
+    'index': 'water refills in my area',
+    'refilling-station': 'the planned water refill station',
+    'water-purification': 'how your water will be treated and tested',
+    'water-dispensers': 'the planned water dispensers',
+    'subscriptions': 'the planned monthly water plans',
+    'shop': 'the planned packaged water range',
+    'about': 'NeutrapH’s plans',
+    'contact': 'NeutrapH’s planned services'
+  };
+  const topic = topics[page] || 'NeutrapH’s planned services';
+  const text = 'Hi NeutrapH, I’m interested in ' + topic + '. My area is: ';
+  document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function(link){
+    const url = new URL(link.href);
+    if (url.searchParams.has('text')) return;
+    url.searchParams.set('text', text);
+    link.href = url.toString();
+  });
+})();

@@ -1,0 +1,9 @@
+/* 28 Nov 2026: WCAG AA contrast fixes found by axe-core. Loaded last on every page. */
+body .trust-box .text-link{color:#9be8f0!important}
+body .journey-strip li span{color:#05606b!important}
+body.page-subscriptions .sub-price .price-unit{color:#4a5b5e!important;opacity:1!important}
+body .refill-price>p{color:#46595c!important}
+body.premium-page main .section-label{color:#1f646c!important}
+body.page-about figcaption span{color:#46595c!important}
+body.page-about article>span{color:#2f6a71!important}
+body .form-privacy,body #enquiry-form p{color:#4d5f61!important}
