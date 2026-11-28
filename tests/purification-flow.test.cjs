@@ -17,6 +17,8 @@ test('Treatment guide and diagram describe the same complete journey in the same
  assert.ok(stages.indexOf('Antiscalant dosing') < stages.indexOf('High-pressure pump'));
  assert.ok(stages.indexOf('RO membrane') < stages.indexOf('UV treatment'));
  assert.equal(stages.at(-1), 'Treated water');
+ assert.ok(stages.indexOf('UV treatment') < stages.indexOf('Ozone (optional)') && stages.indexOf('Ozone (optional)') < stages.indexOf('Protected storage'));
+ assert.match(html, /not part of the equipment ordered so far/);
  for (let i = 0; i < stages.length; i++) assert.equal((html.match(new RegExp('class="fs" data-stage="' + i + '"', 'g'))||[]).length, 2, 'stage ' + i + ' in both diagrams');
  assert.equal((html.match(/class="flow-stage"/g)||[]).length,stages.length);
 });

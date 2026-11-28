@@ -15,6 +15,7 @@
  ["High-pressure pump", "Pressure drives the separation at the RO membrane. Pressure itself does not remove contaminants."],
  ["RO membrane", "Water crosses the membrane as permeate. A separate concentrate stream carries rejected substances away. Removal is not absolute."],
  ["UV treatment", "Validated UV treatment inactivates microorganisms. It does not remove dissolved salts or provide lasting protection after treatment."],
+ ["Ozone (optional)", "NeutrapH is considering an ozone generator as an extra disinfection layer. Ozone is a strong oxidant that inactivates microorganisms; its dose must be controlled and tested because it can form by-products in some waters. It is not part of the equipment ordered so far."],
  ["Protected storage", "Treated water enters a closed, protected tank. Hygienic storage and maintenance help prevent recontamination."],
  ["Treated water", "The filling station supplies customers’ containers only after the treated water has passed appropriate water-quality testing. A clear appearance alone does not prove safety."]
  ];
