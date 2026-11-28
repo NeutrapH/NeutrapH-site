@@ -6,8 +6,8 @@
  const toggle=root.querySelector('#flow-toggle'), description=root.querySelector('#flow-description');
  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
  let playing=!reduced.matches;
- const stages=[
- ["Raw water tank", "Borehole water is brought to the station in a 1,000 L IBC tank. Laboratory testing of the source water guides which treatment stages are needed."],
+const stages=[
+ ["Raw water tank", "Borehole water is brought to the station in a 1,000 L IBC tank, and a transfer pump moves it from the IBC into the treatment unit. Laboratory testing of the source water guides which treatment stages are needed."],
  ["Multimedia filter", "Layers of filter sand hold back suspended particles, and a layer of activated carbon reduces chlorine and selected taste- and odour-causing substances. Together they prepare the water for the softener and RO. Dissolved salts pass through."],
  ["Water softener", "Ion-exchange resin reduces calcium and magnesium hardness before RO, helping limit scale on the membrane. Resin needs regeneration and maintenance; softening does not disinfect water."],
  ["Antiscalant dosing", "A small dosing pump adds a membrane antiscalant to help stop minerals forming scale on the RO membrane. The dose must be set for this water and checked during operation."],
