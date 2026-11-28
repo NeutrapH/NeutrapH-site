@@ -8,8 +8,7 @@
  let playing=!reduced.matches;
  const stages=[
  ["Raw water tank", "Borehole water is brought to the station in a 1,000 L IBC tank. Laboratory testing of the source water guides which treatment stages are needed."],
- ["Ultrafiltration", "An ultrafiltration (UF) membrane holds back fine suspended particles and cloudiness before the water reaches the other stages. Dissolved salts pass through."],
- ["Activated carbon", "Suitable carbon media reduces chlorine and selected taste- and odour-causing substances, helping prepare water for RO."],
+ ["Multimedia filter", "Layers of filter sand hold back suspended particles, and a layer of activated carbon reduces chlorine and selected taste- and odour-causing substances. Together they prepare the water for the softener and RO. Dissolved salts pass through."],
  ["Water softener", "Ion-exchange resin reduces calcium and magnesium hardness before RO, helping limit scale on the membrane. Resin needs regeneration and maintenance; softening does not disinfect water."],
  ["Antiscalant dosing", "A small dosing pump adds a membrane antiscalant to help stop minerals forming scale on the RO membrane. The dose must be set for this water and checked during operation."],
  ["Cartridge filter", "A fine polypropylene cartridge catches remaining particles so they do not reach the pump and membrane. Cartridges are replaced on a schedule."],

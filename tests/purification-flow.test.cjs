@@ -12,7 +12,7 @@ test('Treatment guide and diagram describe the same complete journey in the same
  const guide = html.match(/<div class="learn-grid">[\s\S]*?<\/article><\/div>/)[0];
  assert.deepEqual([...strip.matchAll(/<li><span>\d+<\/span>([^<]+)<\/li>/g)].map(m => m[1]),stages);
  assert.deepEqual([...guide.matchAll(/<h3>([^<]+)<\/h3>/g)].map(m => m[1]),stages);
- assert.ok(stages.indexOf('Activated carbon') < stages.indexOf('Water softener'));
+ assert.ok(stages.indexOf('Multimedia filter') === 1 && stages.indexOf('Multimedia filter') < stages.indexOf('Water softener'));
  assert.ok(stages.indexOf('Water softener') < stages.indexOf('Antiscalant dosing'));
  assert.ok(stages.indexOf('Antiscalant dosing') < stages.indexOf('High-pressure pump'));
  assert.ok(stages.indexOf('RO membrane') < stages.indexOf('UV treatment'));
