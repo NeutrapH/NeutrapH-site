@@ -1,0 +1,12 @@
+# GitHub Pages build settings. Keep internal notes, tests, build scripts and
+# unused payment code out of the published site.
+exclude:
+  - "*.md"
+  - api/
+  - archive/
+  - netlify/
+  - netlify.toml
+  - scripts/
+  - templates/
+  - tests/
+  - vercel.json

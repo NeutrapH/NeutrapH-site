@@ -36,15 +36,18 @@ test('Displayed prices match the agreed placeholders and each carries a qualific
     'subscriptions.html': ['249', '399', '549'],
     'shop.html': ['49.99', '99.99', '39.99', '59.99', '119.99'],
     'water-dispensers.html': ['1,999.99', '2,499.99', '2,999.99'],
-    'refilling-station.html': ['2.50']
+    'refilling-station.html': ['2.00']
   };
   for (const [page, prices] of Object.entries(expected)) {
     const html = fs.readFileSync(path.join(root, page), 'utf8');
     assert.deepEqual([...html.matchAll(/\bR([\d,.]+)/g)].map(m => m[1]), prices, page);
-    assert.equal((html.match(/Placeholder price · subject to change before launch/g) || []).length, prices.length, page);
+    const label = page === 'refilling-station.html'
+      ? /Placeholder price · subject to change before launch/g
+      : /Placeholder price · later phase, not yet costed/g;
+    assert.equal((html.match(label) || []).length, prices.length, page);
   }
   const launch = fs.readFileSync(path.join(root, 'launch-information.html'), 'utf8');
-  assert.match(launch, /Water-test evidence is pending/);
+  assert.match(launch, /Treated-water test results are pending/);
   assert.match(launch, /Equipment specifications are not yet available/);
   assert.match(launch, /Operating terms are not yet available/);
 });
@@ -112,7 +115,7 @@ test('Plan and service selection handles all supported values and rejects unknow
 test('The enquiry form confirms accepted submissions and keeps details after failed attempts', async () => {
   const html = fs.readFileSync(path.join(root, 'contact.html'), 'utf8');
   assert.match(html, /<section[^>]*id="enquiry-success"[^>]*\bhidden>/);
-  assert.match(html, /A NeutrapH representative will get back to you within 24 hours\./);
+  assert.match(html, /A NeutrapH representative will get back to you within 2 working days\./);
   const formUrl = 'https://formspree.io/f/testform';
   for (const [endpoint, reply, expectedState] of [
     [formUrl, { next: '/thanks' }, 'success'],
