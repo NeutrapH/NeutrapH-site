@@ -27,6 +27,7 @@ test('All pages have unique search descriptions and matching production canonica
 
 test('Shared navigation/contact information stays consistent across every page', () => {
   execFileSync(process.execPath, ['scripts/sync-shared.cjs', '--check'], {cwd:root});
+  execFileSync(process.execPath, ['scripts/build-css.cjs', '--check'], {cwd:root});
   for (const page of pages) {
     const html = read(page);
     assert.match(html, /href="tel:\+27798134597"/);

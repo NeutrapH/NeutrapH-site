@@ -1,0 +1,135 @@
+{
+  "404.html": [
+    "style.css",
+    "layout.css",
+    "prelaunch.css",
+    "usability.css",
+    "brand-palette.css",
+    "a11y-contrast.css"
+  ],
+  "about.html": [
+    "style.css",
+    "page-about.css",
+    "layout.css",
+    "prelaunch.css",
+    "usability.css",
+    "brand-palette.css",
+    "premium-pages.css",
+    "hero-logo-colors.css",
+    "a11y-contrast.css"
+  ],
+  "contact.html": [
+    "style.css",
+    "layout.css",
+    "prelaunch.css",
+    "usability.css",
+    "hero-v2.css",
+    "brand-palette.css",
+    "premium-pages.css",
+    "hero-logo-colors.css",
+    "a11y-contrast.css"
+  ],
+  "index.html": [
+    "style.css",
+    "layout.css",
+    "prelaunch.css",
+    "usability.css",
+    "hero-v2.css",
+    "brand-palette.css",
+    "hero-logo-colors.css",
+    "a11y-contrast.css"
+  ],
+  "launch-information.html": [
+    "style.css",
+    "layout.css",
+    "prelaunch.css",
+    "usability.css",
+    "brand-palette.css",
+    "a11y-contrast.css"
+  ],
+  "payment-cancelled.html": [
+    "style.css",
+    "page-payment-cancelled.css",
+    "layout.css",
+    "prelaunch.css",
+    "usability.css",
+    "brand-palette.css",
+    "a11y-contrast.css"
+  ],
+  "payment-success.html": [
+    "style.css",
+    "page-payment-success.css",
+    "layout.css",
+    "prelaunch.css",
+    "usability.css",
+    "brand-palette.css",
+    "a11y-contrast.css"
+  ],
+  "privacy.html": [
+    "style.css",
+    "layout.css",
+    "prelaunch.css",
+    "usability.css",
+    "brand-palette.css",
+    "a11y-contrast.css"
+  ],
+  "refilling-station.html": [
+    "style.css",
+    "page-refilling-station.css",
+    "layout.css",
+    "prelaunch.css",
+    "usability.css",
+    "hero-v2.css",
+    "brand-palette.css",
+    "premium-pages.css",
+    "hero-logo-colors.css",
+    "a11y-contrast.css"
+  ],
+  "shop.html": [
+    "style.css",
+    "page-Shop.css",
+    "layout.css",
+    "prelaunch.css",
+    "usability.css",
+    "hero-v2.css",
+    "brand-palette.css",
+    "premium-pages.css",
+    "hero-logo-colors.css",
+    "a11y-contrast.css"
+  ],
+  "subscriptions.html": [
+    "style.css",
+    "page-subscriptions.css",
+    "layout.css",
+    "prelaunch.css",
+    "usability.css",
+    "hero-v2.css",
+    "brand-palette.css",
+    "premium-pages.css",
+    "hero-logo-colors.css",
+    "a11y-contrast.css"
+  ],
+  "water-dispensers.html": [
+    "style.css",
+    "layout.css",
+    "prelaunch.css",
+    "usability.css",
+    "hero-v2.css",
+    "brand-palette.css",
+    "premium-pages.css",
+    "hero-logo-colors.css",
+    "a11y-contrast.css"
+  ],
+  "water-purification.html": [
+    "style.css",
+    "layout.css",
+    "prelaunch.css",
+    "usability.css",
+    "hero-v2.css",
+    "brand-palette.css",
+    "purification-learning.css",
+    "purification-flow.css",
+    "hero-logo-colors.css",
+    "a11y-contrast.css"
+  ]
+}

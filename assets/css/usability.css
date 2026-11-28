@@ -560,7 +560,7 @@ footer .footer-grid > div:first-child .footer-about {
   text-align: left !important;
   transform: none !important;
 }
-footer .footer-col h4 {
+footer .footer-col h2 {
   margin: 2px 0 18px !important;
   color: #FFFFFF !important;
   font-size: 15px !important;
@@ -652,7 +652,7 @@ footer .social-btn img {
   footer .footer-grid > div:first-child .footer-logo-img {
     width: 180px !important;
   }
-  footer .footer-col h4 {
+  footer .footer-col h2 {
     margin-bottom: 14px !important;
   }
 }
