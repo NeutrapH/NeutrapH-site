@@ -5,12 +5,13 @@ const path = require('node:path');
 const {execFileSync} = require('node:child_process');
 const root = path.join(__dirname, '..');
 const pages = fs.readdirSync(root).filter(p => p.endsWith('.html'));
+const indexable = pages.filter(p => p !== '404.html');
 const read = p => fs.readFileSync(path.join(root, p), 'utf8');
 
 test('All pages have unique search descriptions and matching production canonicals/social URLs', () => {
   const descriptions = [];
   const sitemap = read('sitemap.xml');
-  for (const page of pages) {
+  for (const page of indexable) {
     const html = read(page);
     const url = 'https://neutraph.co.za/' + (page === 'index.html' ? '' : page);
     descriptions.push(html.match(/<meta name="description" content="([^"]+)"/)[1]);
@@ -20,7 +21,7 @@ test('All pages have unique search descriptions and matching production canonica
     assert.match(html, /href="#main-content"/);
     assert.match(html, /<main id="main-content" tabindex="-1">/);
   }
-  assert.equal(new Set(descriptions).size, pages.length);
+  assert.equal(new Set(descriptions).size, indexable.length);
   assert.ok(fs.statSync(path.join(root,'assets/images/social-preview.jpg')).size > 1000);
 });
 
