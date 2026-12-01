@@ -1,6 +1,7 @@
 const phone = '27798134597';
 function toggleMenu(){const nav=document.querySelector('nav');const button=document.querySelector('.menu-toggle');const open=nav.classList.toggle('open');button.setAttribute('aria-expanded',String(open));button.setAttribute('aria-label',open?'Close menu':'Open menu');}
 function orderProduct(product){const input=document.getElementById('qty-'+product.replace(/[^a-z0-9]/gi,''));const qty=input?input.value:'1';const msg='Hi NeutrapH, I am interested in the planned '+product+' (quantity: '+qty+'). Please share information about launch availability. This is an enquiry, not an order.';window.open('https://wa.me/'+phone+'?text='+encodeURIComponent(msg),'_blank','noopener');}
+function orderAvailable(product){const input=document.getElementById('qty-'+product.replace(/[^a-z0-9]/gi,''));const qty=input?input.value:'1';const msg='Hi NeutrapH, I would like to order the '+product+' (quantity: '+qty+'). Please confirm the price and delivery.';window.open('https://wa.me/'+phone+'?text='+encodeURIComponent(msg),'_blank','noopener');}
 (function setupEnquiryForm() {
   const form = document.getElementById('enquiry-form');
   if (!form) return;

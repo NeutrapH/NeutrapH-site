@@ -34,7 +34,7 @@ test('Displayed prices match the agreed placeholders and each carries a qualific
   const expected = {
     'index.html': ['249', '399', '549'],
     'subscriptions.html': ['249', '399', '549'],
-    'shop.html': ['49.99', '99.99', '39.99', '59.99', '119.99'],
+    'shop.html': ['150.94', '169.63', '127.94', '142.31', '49.99', '99.99', '39.99', '59.99', '274.92'],
     'water-dispensers.html': ['1,999.99', '2,499.99', '2,999.99'],
     'refilling-station.html': ['2.00']
   };
@@ -44,7 +44,10 @@ test('Displayed prices match the agreed placeholders and each carries a qualific
     const label = page === 'refilling-station.html'
       ? /Placeholder price · subject to change before launch/g
       : /Placeholder price · later phase, not yet costed/g;
-    assert.equal((html.match(label) || []).length, prices.length, page);
+    // Shop Fabocaps bottles are on sale now at supplier cost + VAT + 25% markup (Themba, 1 Dec 2026).
+    const costed = page === 'shop.html' ? 5 : 0;
+    assert.equal((html.match(label) || []).length, prices.length - costed, page);
+    assert.equal((html.match(/Available to order now<\/small>/g) || []).length, costed, page);
   }
   const launch = fs.readFileSync(path.join(root, 'launch-information.html'), 'utf8');
   assert.match(launch, /Treated-water test results are pending/);
@@ -98,6 +101,16 @@ test('Product hand-off preserves quantity, recipient and enquiry-only wording', 
   assert.equal(opened.pathname, '/27798134597');
   assert.match(opened.searchParams.get('text'), /quantity: 3/);
   assert.match(opened.searchParams.get('text'), /enquiry, not an order/);
+});
+
+test('Available bottles hand off as an order with quantity', () => {
+  let opened;
+  runSiteScript({
+    document: { getElementById: id => id === 'qty-189LDispenserBottleempty' ? { value: '2' } : null },
+    window: { open: url => { opened = new URL(url); } }
+  }, 'orderAvailable("18.9L Dispenser Bottle (empty)");');
+  assert.equal(opened.pathname, '/27798134597');
+  assert.match(opened.searchParams.get('text'), /would like to order the 18.9L Dispenser Bottle \(empty\) \(quantity: 2\)/);
 });
 
 test('Plan and service selection handles all supported values and rejects unknown values', () => {

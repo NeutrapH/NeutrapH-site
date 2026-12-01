@@ -5,7 +5,8 @@
     "prelaunch.css",
     "usability.css",
     "brand-palette.css",
-    "a11y-contrast.css"
+    "a11y-contrast.css",
+    "nx-design.css"
   ],
   "about.html": [
     "style.css",
@@ -16,28 +17,29 @@
     "brand-palette.css",
     "premium-pages.css",
     "hero-logo-colors.css",
-    "a11y-contrast.css"
+    "a11y-contrast.css",
+    "nx-design.css"
   ],
   "contact.html": [
     "style.css",
     "layout.css",
     "prelaunch.css",
     "usability.css",
-    "hero-v2.css",
     "brand-palette.css",
     "premium-pages.css",
     "hero-logo-colors.css",
-    "a11y-contrast.css"
+    "a11y-contrast.css",
+    "nx-design.css"
   ],
   "index.html": [
     "style.css",
     "layout.css",
     "prelaunch.css",
     "usability.css",
-    "hero-v2.css",
     "brand-palette.css",
     "hero-logo-colors.css",
-    "a11y-contrast.css"
+    "a11y-contrast.css",
+    "nx-design.css"
   ],
   "launch-information.html": [
     "style.css",
@@ -45,7 +47,8 @@
     "prelaunch.css",
     "usability.css",
     "brand-palette.css",
-    "a11y-contrast.css"
+    "a11y-contrast.css",
+    "nx-design.css"
   ],
   "payment-cancelled.html": [
     "style.css",
@@ -54,7 +57,8 @@
     "prelaunch.css",
     "usability.css",
     "brand-palette.css",
-    "a11y-contrast.css"
+    "a11y-contrast.css",
+    "nx-design.css"
   ],
   "payment-success.html": [
     "style.css",
@@ -63,7 +67,8 @@
     "prelaunch.css",
     "usability.css",
     "brand-palette.css",
-    "a11y-contrast.css"
+    "a11y-contrast.css",
+    "nx-design.css"
   ],
   "privacy.html": [
     "style.css",
@@ -71,7 +76,8 @@
     "prelaunch.css",
     "usability.css",
     "brand-palette.css",
-    "a11y-contrast.css"
+    "a11y-contrast.css",
+    "nx-design.css"
   ],
   "refilling-station.html": [
     "style.css",
@@ -79,11 +85,11 @@
     "layout.css",
     "prelaunch.css",
     "usability.css",
-    "hero-v2.css",
     "brand-palette.css",
     "premium-pages.css",
     "hero-logo-colors.css",
-    "a11y-contrast.css"
+    "a11y-contrast.css",
+    "nx-design.css"
   ],
   "shop.html": [
     "style.css",
@@ -91,11 +97,11 @@
     "layout.css",
     "prelaunch.css",
     "usability.css",
-    "hero-v2.css",
     "brand-palette.css",
     "premium-pages.css",
     "hero-logo-colors.css",
-    "a11y-contrast.css"
+    "a11y-contrast.css",
+    "nx-design.css"
   ],
   "subscriptions.html": [
     "style.css",
@@ -103,33 +109,33 @@
     "layout.css",
     "prelaunch.css",
     "usability.css",
-    "hero-v2.css",
     "brand-palette.css",
     "premium-pages.css",
     "hero-logo-colors.css",
-    "a11y-contrast.css"
+    "a11y-contrast.css",
+    "nx-design.css"
   ],
   "water-dispensers.html": [
     "style.css",
     "layout.css",
     "prelaunch.css",
     "usability.css",
-    "hero-v2.css",
     "brand-palette.css",
     "premium-pages.css",
     "hero-logo-colors.css",
-    "a11y-contrast.css"
+    "a11y-contrast.css",
+    "nx-design.css"
   ],
   "water-purification.html": [
     "style.css",
     "layout.css",
     "prelaunch.css",
     "usability.css",
-    "hero-v2.css",
     "brand-palette.css",
     "purification-learning.css",
     "purification-flow.css",
     "hero-logo-colors.css",
-    "a11y-contrast.css"
+    "a11y-contrast.css",
+    "nx-design.css"
   ]
 }
