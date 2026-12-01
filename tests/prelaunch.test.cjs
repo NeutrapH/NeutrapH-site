@@ -34,7 +34,7 @@ test('Displayed prices match the agreed placeholders and each carries a qualific
   const expected = {
     'index.html': ['249', '399', '549'],
     'subscriptions.html': ['249', '399', '549'],
-    'shop.html': ['49.99', '99.99', '39.99', '59.99', '119.99'],
+    'shop.html': ['150.94', '169.63', '127.94', '49.99', '99.99', '39.99', '59.99', '119.99'],
     'water-dispensers.html': ['1,999.99', '2,499.99', '2,999.99'],
     'refilling-station.html': ['2.00']
   };
@@ -44,7 +44,10 @@ test('Displayed prices match the agreed placeholders and each carries a qualific
     const label = page === 'refilling-station.html'
       ? /Placeholder price · subject to change before launch/g
       : /Placeholder price · later phase, not yet costed/g;
-    assert.equal((html.match(label) || []).length, prices.length, page);
+    // Shop tap bottles carry costed supplier-based prices (Fabocaps quote + VAT + 25% markup, 1 Dec 2026).
+    const costed = page === 'shop.html' ? 3 : 0;
+    assert.equal((html.match(label) || []).length, prices.length - costed, page);
+    assert.equal((html.match(/Pre-launch price · subject to change before launch/g) || []).length, costed, page);
   }
   const launch = fs.readFileSync(path.join(root, 'launch-information.html'), 'utf8');
   assert.match(launch, /Treated-water test results are pending/);
