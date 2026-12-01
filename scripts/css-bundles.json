@@ -34,10 +34,10 @@
     "layout.css",
     "prelaunch.css",
     "usability.css",
-    "hero-v2.css",
     "brand-palette.css",
     "hero-logo-colors.css",
-    "a11y-contrast.css"
+    "a11y-contrast.css",
+    "nx-design.css"
   ],
   "launch-information.html": [
     "style.css",
@@ -125,11 +125,11 @@
     "layout.css",
     "prelaunch.css",
     "usability.css",
-    "hero-v2.css",
     "brand-palette.css",
     "purification-learning.css",
     "purification-flow.css",
     "hero-logo-colors.css",
-    "a11y-contrast.css"
+    "a11y-contrast.css",
+    "nx-design.css"
   ]
 }
