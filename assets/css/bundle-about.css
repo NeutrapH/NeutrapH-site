@@ -3407,3 +3407,8 @@ body.page-our-shop #dispenser-bottles .shop-img-wrap img{position:static;aspect-
 .nx-factband{padding-top:28px}
 .nx-factband .nx-facts li+li{border-top:1px solid var(--nx-line)}
 }
+@media(min-width:1101px){
+.nx-founder-grid{grid-template-columns:1.2fr .8fr}
+.nx-founder-grid>div:first-child{order:2}
+.nx-founder-copy{order:1}
+}
