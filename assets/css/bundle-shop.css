@@ -3415,3 +3415,4 @@ body.page-our-shop #dispenser-bottles .shop-img-wrap img{position:static;aspect-
 .nx-founder-arch::before{inset:14px -14px -14px 14px}
 .nx-founder-arch::after{width:80px;height:80px;left:-16px;top:-16px}
 }
+body footer .footer-grid > div:first-child .footer-legal{font-family:"Open Sans",Arial,sans-serif!important;font-size:14px!important;font-weight:500!important;line-height:1.7!important;color:#b8d0d6!important;max-width:300px!important;margin-top:12px!important}
