@@ -3491,11 +3491,13 @@ body.page-our-shop #dispenser-bottles .shop-img-wrap img{position:static;aspect-
 .nx-hero--light+section{background:var(--nx-cream)!important}
 .nx-hero--founder .nx-hero-grid--bleed{align-items:center}
 .nx-founder-figure{margin:0;padding:48px max(40px,calc((100vw - 1240px)/2 + 40px)) 8px 24px;display:flex;flex-direction:column;align-items:center}
-.nx-founder-arch{position:relative;width:min(100%,400px);aspect-ratio:3/4}
-.nx-founder-arch::before{content:"";position:absolute;inset:-16px -16px 28px 28px;border:1.5px solid #9fd6da;border-radius:220px 220px 28px 28px;z-index:0}
-.nx-founder-arch::after{content:"";position:absolute;right:-34px;top:38%;width:92px;height:92px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#c4f0f0,#7fd3dc);opacity:.7;z-index:0}
-.nx-founder-arch img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;object-position:center 18%;border-radius:220px 220px 28px 28px;box-shadow:0 30px 60px #103d4b29}
-.nx-founder-caption{position:relative;z-index:2;text-align:center;margin-top:26px}
+.nx-founder-arch{position:relative;width:min(100%,380px);aspect-ratio:4/5}
+.nx-founder-arch::before{content:"";position:absolute;inset:22px -22px -22px 22px;border-radius:28px;background:linear-gradient(135deg,var(--nx-teal) 0%,var(--nx-teal2) 55%,var(--nx-cyan) 100%);z-index:0}
+.nx-founder-arch::after{content:"";position:absolute;left:-26px;top:-26px;width:120px;height:120px;background-image:radial-gradient(#7fc9cf 1.6px,transparent 1.7px);background-size:14px 14px;z-index:0;opacity:.9}
+.nx-founder-arch img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;object-position:center 18%;border-radius:28px;box-shadow:0 28px 56px #103d4b33}
+.nx-founder-chip{position:absolute;z-index:2;left:16px;bottom:16px;display:inline-flex;align-items:center;gap:8px;padding:8px 14px 8px 10px;border-radius:999px;background:#ffffffd9;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font:700 12px/1 Montserrat,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--nx-deep);box-shadow:0 8px 20px #082f4024}
+.nx-founder-chip::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--nx-cyan);box-shadow:0 0 0 4px #00c9ee33}
+.nx-founder-caption{position:relative;z-index:2;text-align:center;margin-top:44px}
 .nx-founder-caption .nx-label{justify-content:center}
 .nx-founder-caption h2{font:800 clamp(28px,2.6vw,36px)/1.1 Montserrat,sans-serif;letter-spacing:-.03em;color:var(--nx-ink);margin:10px 0 6px}
 .nx-founder-caption .nx-role{margin:0}
@@ -3503,5 +3505,6 @@ body.page-our-shop #dispenser-bottles .shop-img-wrap img{position:static;aspect-
 @media(max-width:900px){
 .nx-founder-figure{padding:8px 22px 16px}
 .nx-founder-arch{width:min(82%,340px)}
-.nx-founder-arch::after{width:64px;height:64px;right:-18px}
+.nx-founder-arch::before{inset:14px -14px -14px 14px}
+.nx-founder-arch::after{width:80px;height:80px;left:-16px;top:-16px}
 }
