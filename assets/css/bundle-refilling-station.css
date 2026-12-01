@@ -3484,11 +3484,6 @@ body.page-our-shop #dispenser-bottles .shop-img-wrap img{position:static;aspect-
 .nx-factband{padding-top:28px}
 .nx-factband .nx-facts li+li{border-top:1px solid var(--nx-line)}
 }
-@media(min-width:1101px){
-.nx-founder-grid{grid-template-columns:1.2fr .8fr}
-.nx-founder-grid>div:first-child{order:2}
-.nx-founder-copy{order:1}
-}
 .nx-hero--light{background:#f1f7f6;color:var(--nx-ink);border-bottom:1px solid var(--nx-line)}
 .nx-hero--light h1{color:var(--nx-ink)}
 .nx-hero--light h1 span{background:linear-gradient(100deg,#0865dc 0%,#008fca 48%,#00b4d8 100%);-webkit-background-clip:text;background-clip:text;color:#0875dc}
@@ -3500,3 +3495,19 @@ body.page-our-shop #dispenser-bottles .shop-img-wrap img{position:static;aspect-
 .nx-hero--light .nx-btn--ghost:hover{border-color:var(--nx-teal);color:var(--nx-deep)}
 .nx-hero--light .nx-footnote{color:#58747b}
 .nx-hero--light+section{background:var(--nx-cream)!important}
+.nx-hero--founder .nx-hero-grid--bleed{align-items:center}
+.nx-founder-figure{margin:0;padding:48px max(40px,calc((100vw - 1240px)/2 + 40px)) 8px 24px;display:flex;flex-direction:column;align-items:center}
+.nx-founder-arch{position:relative;width:min(100%,400px);aspect-ratio:3/4}
+.nx-founder-arch::before{content:"";position:absolute;inset:-16px -16px 28px 28px;border:1.5px solid #9fd6da;border-radius:220px 220px 28px 28px;z-index:0}
+.nx-founder-arch::after{content:"";position:absolute;right:-34px;top:38%;width:92px;height:92px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#c4f0f0,#7fd3dc);opacity:.7;z-index:0}
+.nx-founder-arch img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;object-position:center 18%;border-radius:220px 220px 28px 28px;box-shadow:0 30px 60px #103d4b29}
+.nx-founder-caption{position:relative;z-index:2;text-align:center;margin-top:26px}
+.nx-founder-caption .nx-label{justify-content:center}
+.nx-founder-caption h2{font:800 clamp(28px,2.6vw,36px)/1.1 Montserrat,sans-serif;letter-spacing:-.03em;color:var(--nx-ink);margin:10px 0 6px}
+.nx-founder-caption .nx-role{margin:0}
+.nx-founder-kicker{font:700 clamp(24px,2.4vw,32px)/1.2 Montserrat,sans-serif;color:var(--nx-ink);margin:14px 0 0;letter-spacing:-.02em}
+@media(max-width:900px){
+.nx-founder-figure{padding:8px 22px 16px}
+.nx-founder-arch{width:min(82%,340px)}
+.nx-founder-arch::after{width:64px;height:64px;right:-18px}
+}
