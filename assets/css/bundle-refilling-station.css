@@ -3515,3 +3515,15 @@ body.page-our-shop #dispenser-bottles .shop-img-wrap img{position:static;aspect-
 .nx-founder-arch::after{width:80px;height:80px;left:-16px;top:-16px}
 }
 body footer .footer-grid > div:first-child .footer-legal{font-family:"Open Sans",Arial,sans-serif!important;font-size:14px!important;font-weight:500!important;line-height:1.7!important;color:#b8d0d6!important;max-width:300px!important;margin-top:12px!important}
+.nx-hero:has(.nx-hero-grid--bleed){padding-bottom:0}
+.nx-hero-grid--bleed .nx-hero-copy{padding-bottom:84px}
+.nx-hero--founder .nx-hero-copy{padding-bottom:44px}
+@media(max-width:900px){
+.nx-hero-grid--bleed .nx-hero-copy{padding-bottom:32px}
+.nx-bleed{aspect-ratio:auto!important;min-height:0}
+.nx-bleed img{position:static;display:block;width:100%;height:auto;object-fit:contain}
+}
+@media(min-width:901px){
+.nx-bleed{min-height:632px}
+.nx-hero-grid--bleed .nx-hero-copy{padding-bottom:44px}
+}
