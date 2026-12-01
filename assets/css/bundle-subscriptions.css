@@ -3483,3 +3483,14 @@ body.page-our-shop #dispenser-bottles .shop-img-wrap img{position:static;aspect-
 .nx-founder-grid>div:first-child{order:2}
 .nx-founder-copy{order:1}
 }
+.nx-hero--light{background:#f1f7f6;color:var(--nx-ink);border-bottom:1px solid var(--nx-line)}
+.nx-hero--light h1{color:var(--nx-ink)}
+.nx-hero--light h1 span{background:linear-gradient(100deg,#0865dc 0%,#008fca 48%,#00b4d8 100%);-webkit-background-clip:text;background-clip:text;color:#0875dc}
+.nx-hero--light .nx-lead{color:#46616a}
+.nx-hero--light .nx-pill{background:#fff;border-color:var(--nx-line);color:var(--nx-teal)}
+.nx-hero--light .nx-btn--aqua{background:var(--nx-teal);color:#fff}
+.nx-hero--light .nx-btn--aqua:hover{background:var(--nx-deep)}
+.nx-hero--light .nx-btn--ghost{border-color:#a9c3c5;color:var(--nx-teal);background:#fff}
+.nx-hero--light .nx-btn--ghost:hover{border-color:var(--nx-teal);color:var(--nx-deep)}
+.nx-hero--light .nx-footnote{color:#58747b}
+.nx-hero--light+section{background:var(--nx-cream)!important}
