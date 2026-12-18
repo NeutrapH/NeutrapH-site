@@ -3407,3 +3407,11 @@ body .nx-hero:not(.nx-hero--light):not(.nx-hero--ph) .nx-btn--ghost:hover,body .
 body main .nx-hero.nx-hero--ph .nx-btn--ghost{border:1.5px solid #5fc3d3!important}
 body main .nx-hero.nx-hero--ph .nx-pill{border:1px solid #79dbe8!important}
 body .nx-why article,body .nx-why li{border:1px solid rgba(255,255,255,.22)!important}
+body main .nx-hero.nx-hero--teal{background:#07566b!important;background-image:none!important;color:#effafa}
+body main .nx-hero.nx-hero--teal .nx-lead{color:#d3ecef!important}
+body main .nx-hero.nx-hero--teal .nx-pill{background:rgba(255,255,255,.1)!important;border:1px solid rgba(255,255,255,.35)!important;color:#effafa!important}
+body main .nx-hero.nx-hero--teal .nx-btn--ghost{background:rgba(255,255,255,.08)!important;border:1.5px solid rgba(255,255,255,.55)!important;color:#fff!important}
+body main .nx-hero.nx-hero--teal .nx-btn--ghost:hover{border-color:#9be0e1!important}
+body main .nx-hero.nx-hero--teal h1 span{background-image:linear-gradient(100deg,#8fd0ff 0%,#5fe3f2 55%,#b9eeee 100%)!important;color:#8fd0ff!important}
+body main .nx-hero.nx-hero--teal .nx-founder-caption,body main .nx-hero.nx-hero--teal .nx-founder-caption *{color:#effafa}
+body main .nx-hero.nx-hero--teal .nx-founder-caption .nx-label{color:#9be0e1!important}
