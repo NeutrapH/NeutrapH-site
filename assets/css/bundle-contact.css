@@ -3549,3 +3549,13 @@ body main .nx-hero.nx-hero--teal .nx-btn--ghost:hover{border-color:#9be0e1!impor
 body main .nx-hero.nx-hero--teal h1 span{background-image:linear-gradient(100deg,#8fd0ff 0%,#5fe3f2 55%,#b9eeee 100%)!important;color:#8fd0ff!important}
 body main .nx-hero.nx-hero--teal .nx-founder-caption,body main .nx-hero.nx-hero--teal .nx-founder-caption *{color:#effafa}
 body main .nx-hero.nx-hero--teal .nx-founder-caption .nx-label{color:#9be0e1!important}
+body main .nx-hero.nx-hero--stone{background:#ece6dc!important;background-image:none!important;color:#082f40}
+body main .nx-hero.nx-hero--stone h1{color:#082f40!important}
+body main .nx-hero.nx-hero--stone h1 span{background-image:linear-gradient(100deg,#0865dc 0%,#007fb0 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:#0865dc!important}
+body main .nx-hero.nx-hero--stone .nx-lead{color:#3d4f55!important}
+body main .nx-hero.nx-hero--stone .nx-pill{background:#fff!important;border:1px solid #d6cdbf!important;color:#082f40!important}
+body main .nx-hero.nx-hero--stone .nx-btn--aqua{background:#082f40!important;color:#fff!important}
+body main .nx-hero.nx-hero--stone .nx-btn--ghost{background:#fff!important;border:1.5px solid #cbbfae!important;color:#082f40!important}
+body main .nx-hero.nx-hero--stone .nx-btn--ghost:hover{border-color:#082f40!important}
+body main .nx-hero.nx-hero--stone .nx-founder-caption h2{color:#082f40!important}
+body main .nx-hero.nx-hero--stone .nx-founder-caption .nx-label,body main .nx-hero.nx-hero--stone .nx-founder-caption .nx-role{color:#07566b!important}
