@@ -3428,3 +3428,6 @@ body footer .footer-grid > div:first-child .footer-legal{font-family:"Open Sans"
 .nx-bleed{min-height:632px}
 .nx-hero-grid--bleed .nx-hero-copy{padding-bottom:44px}
 }
+.nx-bleed--station{background:#fff}
+.nx-bleed--station img{object-fit:contain}
+@media (max-width:900px){.nx-bleed--station{aspect-ratio:1/1}}
