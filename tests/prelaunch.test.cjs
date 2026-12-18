@@ -33,19 +33,19 @@ test('Every public page is explicitly pre-launch without checkout or unsupported
 
 test('Displayed prices match the agreed placeholders and each carries a qualification', () => {
   const expected = {
-    'index.html': ['2.00', '249', '399', '549'],
+    'index.html': ['2.00', '2.00', '2.00', '249', '399', '549'],
     'subscriptions.html': ['249', '399', '549'],
     'shop.html': ['2.00', '150.94', '169.63', '127.94', '142.31', '49.99', '99.99', '39.99', '59.99', '274.92'],
     'water-dispensers.html': ['1,999.99', '2,499.99', '2,999.99']
   };
   for (const [page, prices] of Object.entries(expected)) {
     // 'card from R30' is the card-payment minimum (Themba, 18 Dec 2026), not a product price.
-    const html = fs.readFileSync(path.join(root, page), 'utf8').replace(/card from R30/g, 'card from thirty rand');
+    const html = fs.readFileSync(path.join(root, page), 'utf8').replace(/card from R30/g, 'card from thirty rand').replace(/<meta[^>]*>/g, ''); // search descriptions repeat on-page prices
     assert.deepEqual([...html.matchAll(/\bR([\d,.]+)/g)].map(m => m[1]), prices, page);
     const label = /Placeholder price · later phase, not yet costed/g;
     // The R2.00/L refill price is confirmed (Themba, 18 Dec 2026); index.html shows it without a label.
     const refill = page === 'shop.html' ? 1 : 0;
-    const plain = page === 'index.html' ? 1 : 0;
+    const plain = page === 'index.html' ? 3 : 0;
     assert.equal((html.match(/Confirmed price · refills start once the treated water passes testing/g) || []).length, refill, page);
     // Shop Fabocaps bottles are on sale now at supplier cost + VAT + 25% markup (Themba, 1 Dec 2026).
     const costed = page === 'shop.html' ? 5 : 0;
