@@ -4,7 +4,8 @@ const fs = require('node:fs');
 const path = require('node:path');
 const {execFileSync} = require('node:child_process');
 const root = path.join(__dirname, '..');
-const pages = fs.readdirSync(root).filter(p => p.endsWith('.html'));
+// Redirect stubs for old addresses (e.g. refilling-station.html -> shop.html#refill) are not full pages.
+const pages = fs.readdirSync(root).filter(p => p.endsWith('.html') && !/http-equiv="refresh"/.test(fs.readFileSync(path.join(root, p), 'utf8')));
 const indexable = pages.filter(p => p !== '404.html');
 const read = p => fs.readFileSync(path.join(root, p), 'utf8');
 

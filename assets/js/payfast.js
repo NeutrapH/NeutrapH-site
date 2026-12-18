@@ -84,7 +84,7 @@
     'pack-water-1-5l-6pack': { name: '6x1.5L Water Bottles', description: '6 pack of 1.5L NeutrapH water bottles', amount: '99.99', quantitySelectId: 'qty-6x15LWaterBottles' },
     'pack-water-5l': { name: '5L Water Bottle', description: '5L NeutrapH water bottle', amount: '39.99', quantitySelectId: 'qty-5LWaterBottle' },
     'pack-water-10l': { name: '10L Water Bottle', description: '10L NeutrapH water bottle', amount: '59.99', quantitySelectId: 'qty-10LWaterBottle' },
-    'pack-water-18-9l': { name: '18.9L Water Dispenser Bottle', description: '18.9L reusable NeutrapH water dispenser bottle', amount: '119.99', quantitySelectId: 'qty-189LWaterDispenserBottle' }
+    'pack-water-18-9l': { name: '18.9L Water Dispenser Bottle', description: '18.9L reusable polycarbonate dispenser bottle with cap (empty)', amount: '274.92', quantitySelectId: 'qty-189LDispenserBottleempty' }
   };
 
   const PAYFAST_HOSTS = {

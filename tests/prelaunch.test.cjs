@@ -4,7 +4,8 @@ const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
 const root = path.join(__dirname, '..');
-const pages = fs.readdirSync(root).filter(n => n.endsWith('.html'));
+// Redirect stubs for old addresses (e.g. refilling-station.html -> shop.html#refill) are not full pages.
+const pages = fs.readdirSync(root).filter(n => n.endsWith('.html') && !/http-equiv="refresh"/.test(fs.readFileSync(path.join(root, n), 'utf8')));
 const siteScript = fs.readFileSync(path.join(root, 'assets/js/script.js'), 'utf8');
 
 function runSiteScript(context, after = '') {
@@ -32,19 +33,24 @@ test('Every public page is explicitly pre-launch without checkout or unsupported
 
 test('Displayed prices match the agreed placeholders and each carries a qualification', () => {
   const expected = {
-    'index.html': ['249', '399', '549'],
+    'index.html': ['2.00', '2.00', '2.00', '249', '399', '549'],
     'subscriptions.html': ['249', '399', '549'],
-    'shop.html': ['49.99', '99.99', '39.99', '59.99', '119.99'],
-    'water-dispensers.html': ['1,999.99', '2,499.99', '2,999.99'],
-    'refilling-station.html': ['2.00']
+    'shop.html': ['2.00', '150.94', '169.63', '127.94', '142.31', '49.99', '99.99', '39.99', '59.99', '274.92'],
+    'water-dispensers.html': ['1,999.99', '2,499.99', '2,999.99']
   };
   for (const [page, prices] of Object.entries(expected)) {
-    const html = fs.readFileSync(path.join(root, page), 'utf8');
+    // 'card from R30' is the card-payment minimum (Themba, 18 Dec 2026), not a product price.
+    const html = fs.readFileSync(path.join(root, page), 'utf8').replace(/card from R30/g, 'card from thirty rand').replace(/<meta[^>]*>/g, ''); // search descriptions repeat on-page prices
     assert.deepEqual([...html.matchAll(/\bR([\d,.]+)/g)].map(m => m[1]), prices, page);
-    const label = page === 'refilling-station.html'
-      ? /Placeholder price · subject to change before launch/g
-      : /Placeholder price · later phase, not yet costed/g;
-    assert.equal((html.match(label) || []).length, prices.length, page);
+    const label = /Placeholder price · later phase, not yet costed/g;
+    // The R2.00/L refill price is confirmed (Themba, 18 Dec 2026); index.html shows it without a label.
+    const refill = page === 'shop.html' ? 1 : 0;
+    const plain = page === 'index.html' ? 3 : 0;
+    assert.equal((html.match(/Confirmed price · refills start once the treated water passes testing/g) || []).length, refill, page);
+    // Shop Fabocaps bottles are on sale now at supplier cost + VAT + 25% markup (Themba, 1 Dec 2026).
+    const costed = page === 'shop.html' ? 5 : 0;
+    assert.equal((html.match(label) || []).length, prices.length - costed - refill - plain, page);
+    assert.equal((html.match(/Available to order now<\/small>/g) || []).length, costed, page);
   }
   const launch = fs.readFileSync(path.join(root, 'launch-information.html'), 'utf8');
   assert.match(launch, /Treated-water test results are pending/);
@@ -98,6 +104,16 @@ test('Product hand-off preserves quantity, recipient and enquiry-only wording', 
   assert.equal(opened.pathname, '/27798134597');
   assert.match(opened.searchParams.get('text'), /quantity: 3/);
   assert.match(opened.searchParams.get('text'), /enquiry, not an order/);
+});
+
+test('Available bottles hand off as an order with quantity', () => {
+  let opened;
+  runSiteScript({
+    document: { getElementById: id => id === 'qty-189LDispenserBottleempty' ? { value: '2' } : null },
+    window: { open: url => { opened = new URL(url); } }
+  }, 'orderAvailable("18.9L Dispenser Bottle (empty)");');
+  assert.equal(opened.pathname, '/27798134597');
+  assert.match(opened.searchParams.get('text'), /would like to order the 18.9L Dispenser Bottle \(empty\) \(quantity: 2\)/);
 });
 
 test('Plan and service selection handles all supported values and rejects unknown values', () => {
