@@ -3433,7 +3433,7 @@ body footer .footer-grid > div:first-child .footer-legal{font-family:"Open Sans"
 :root{
 --g-fill:rgba(255,255,255,.52);
 --g-fill-strong:rgba(255,255,255,.72);
---g-edge:rgba(255,255,255,.75);
+--g-edge:#ccdedf;
 --g-shadow:0 10px 34px rgba(8,47,64,.10),inset 0 1px 0 rgba(255,255,255,.9),inset 0 -1px 0 rgba(8,47,64,.04);
 --g-blur:blur(22px) saturate(170%);
 --g-dark-fill:rgba(255,255,255,.08);
@@ -3541,3 +3541,11 @@ body .nx-hero--ph .nx-btn--ghost{background:rgba(255,255,255,.65)!important;bord
 .nx-grad{background:linear-gradient(100deg,#0865dc 0%,#007fb0 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#0865dc}
 .nx-why .nx-grad,.nx-cta .nx-grad,.ro-focus .nx-grad{background-image:linear-gradient(100deg,#5fb4ff 0%,#00c9ee 55%,#9be0e1 100%);color:#5fb4ff}
 @media (forced-colors:active){.nx-grad,.nx-hero--ph h1 span{background:none!important;-webkit-text-fill-color:currentColor!important}}
+body .nx-hero--light .nx-btn--ghost,body .nx-btn--line{border:1.5px solid #a9c3c5!important}
+body .nx-hero--light .nx-btn--ghost:hover,body .nx-btn--line:hover{border-color:#07566b!important}
+body .nx-hero--light .nx-pill{border:1px solid #ccdedf!important}
+body .nx-hero:not(.nx-hero--light):not(.nx-hero--ph) .nx-btn--ghost,body .nx-cta .nx-btn--ghost{border:1.5px solid #4f7c88!important}
+body .nx-hero:not(.nx-hero--light):not(.nx-hero--ph) .nx-btn--ghost:hover,body .nx-cta .nx-btn--ghost:hover{border-color:#9be0e1!important}
+body .nx-hero--ph .nx-btn--ghost{border:1.5px solid #5fc3d3!important}
+body .nx-hero--ph .nx-pill{border:1px solid #79dbe8!important}
+body .nx-why article,body .nx-why li{border:1px solid rgba(255,255,255,.22)!important}
