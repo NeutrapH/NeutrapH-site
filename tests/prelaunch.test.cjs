@@ -4,7 +4,8 @@ const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
 const root = path.join(__dirname, '..');
-const pages = fs.readdirSync(root).filter(n => n.endsWith('.html'));
+// Redirect stubs for old addresses (e.g. refilling-station.html -> shop.html#refill) are not full pages.
+const pages = fs.readdirSync(root).filter(n => n.endsWith('.html') && !/http-equiv="refresh"/.test(fs.readFileSync(path.join(root, n), 'utf8')));
 const siteScript = fs.readFileSync(path.join(root, 'assets/js/script.js'), 'utf8');
 
 function runSiteScript(context, after = '') {
@@ -34,19 +35,19 @@ test('Displayed prices match the agreed placeholders and each carries a qualific
   const expected = {
     'index.html': ['249', '399', '549'],
     'subscriptions.html': ['249', '399', '549'],
-    'shop.html': ['150.94', '169.63', '127.94', '142.31', '49.99', '99.99', '39.99', '59.99', '274.92'],
-    'water-dispensers.html': ['1,999.99', '2,499.99', '2,999.99'],
-    'refilling-station.html': ['2.00']
+    'shop.html': ['2.00', '150.94', '169.63', '127.94', '142.31', '49.99', '99.99', '39.99', '59.99', '274.92'],
+    'water-dispensers.html': ['1,999.99', '2,499.99', '2,999.99']
   };
   for (const [page, prices] of Object.entries(expected)) {
     const html = fs.readFileSync(path.join(root, page), 'utf8');
     assert.deepEqual([...html.matchAll(/\bR([\d,.]+)/g)].map(m => m[1]), prices, page);
-    const label = page === 'refilling-station.html'
-      ? /Placeholder price · subject to change before launch/g
-      : /Placeholder price · later phase, not yet costed/g;
+    const label = /Placeholder price · later phase, not yet costed/g;
+    // The refill price (shop.html, refill section) is a launch placeholder, not a later-phase one.
+    const refill = page === 'shop.html' ? 1 : 0;
+    assert.equal((html.match(/Placeholder price · subject to change before launch/g) || []).length, refill, page);
     // Shop Fabocaps bottles are on sale now at supplier cost + VAT + 25% markup (Themba, 1 Dec 2026).
     const costed = page === 'shop.html' ? 5 : 0;
-    assert.equal((html.match(label) || []).length, prices.length - costed, page);
+    assert.equal((html.match(label) || []).length, prices.length - costed - refill, page);
     assert.equal((html.match(/Available to order now<\/small>/g) || []).length, costed, page);
   }
   const launch = fs.readFileSync(path.join(root, 'launch-information.html'), 'utf8');

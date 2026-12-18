@@ -3060,7 +3060,7 @@ body .form-privacy,body #enquiry-form p{color:#4d5f61!important}
 .nx-tag{align-self:flex-start;font:700 11px/1 'Open Sans',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--nx-mute);background:#e4eeee;padding:7px 10px;border-radius:999px}
 .nx-tag--aqua{background:var(--nx-aqua);color:var(--nx-deep)}
 .nx-tile--feature{grid-column:span 2;flex-direction:row-reverse;background:linear-gradient(135deg,#ffffff 0%,#eef8f8 100%)}
-.nx-tile--feature img{width:46%;height:auto;align-self:center;aspect-ratio:1/1;object-fit:contain;padding:20px;background:#fff}
+.nx-tile--feature img{width:46%;height:auto;align-self:stretch;aspect-ratio:auto;min-height:340px;object-fit:cover;padding:0}
 .nx-tile--feature .nx-tile-body{padding:40px;justify-content:center}
 .nx-tile--feature h3{font-size:clamp(24px,2.4vw,32px)}
 .nx-tile--feature p{font-size:16px}
@@ -3403,6 +3403,3 @@ body footer .footer-grid > div:first-child .footer-legal{font-family:"Open Sans"
 .nx-bleed{min-height:632px}
 .nx-hero-grid--bleed .nx-hero-copy{padding-bottom:44px}
 }
-.nx-bleed--station{background:#fff}
-.nx-bleed--station img{object-fit:contain}
-@media (max-width:900px){.nx-bleed--station{aspect-ratio:1/1}}
