@@ -6,7 +6,8 @@
     "usability.css",
     "brand-palette.css",
     "a11y-contrast.css",
-    "nx-design.css"
+    "nx-design.css",
+    "glass.css"
   ],
   "about.html": [
     "style.css",
@@ -18,7 +19,8 @@
     "premium-pages.css",
     "hero-logo-colors.css",
     "a11y-contrast.css",
-    "nx-design.css"
+    "nx-design.css",
+    "glass.css"
   ],
   "contact.html": [
     "style.css",
@@ -29,7 +31,8 @@
     "premium-pages.css",
     "hero-logo-colors.css",
     "a11y-contrast.css",
-    "nx-design.css"
+    "nx-design.css",
+    "glass.css"
   ],
   "index.html": [
     "style.css",
@@ -39,7 +42,8 @@
     "brand-palette.css",
     "hero-logo-colors.css",
     "a11y-contrast.css",
-    "nx-design.css"
+    "nx-design.css",
+    "glass.css"
   ],
   "launch-information.html": [
     "style.css",
@@ -48,7 +52,8 @@
     "usability.css",
     "brand-palette.css",
     "a11y-contrast.css",
-    "nx-design.css"
+    "nx-design.css",
+    "glass.css"
   ],
   "payment-cancelled.html": [
     "style.css",
@@ -58,7 +63,8 @@
     "usability.css",
     "brand-palette.css",
     "a11y-contrast.css",
-    "nx-design.css"
+    "nx-design.css",
+    "glass.css"
   ],
   "payment-success.html": [
     "style.css",
@@ -68,7 +74,8 @@
     "usability.css",
     "brand-palette.css",
     "a11y-contrast.css",
-    "nx-design.css"
+    "nx-design.css",
+    "glass.css"
   ],
   "privacy.html": [
     "style.css",
@@ -77,7 +84,8 @@
     "usability.css",
     "brand-palette.css",
     "a11y-contrast.css",
-    "nx-design.css"
+    "nx-design.css",
+    "glass.css"
   ],
   "shop.html": [
     "style.css",
@@ -89,7 +97,8 @@
     "premium-pages.css",
     "hero-logo-colors.css",
     "a11y-contrast.css",
-    "nx-design.css"
+    "nx-design.css",
+    "glass.css"
   ],
   "subscriptions.html": [
     "style.css",
@@ -101,7 +110,8 @@
     "premium-pages.css",
     "hero-logo-colors.css",
     "a11y-contrast.css",
-    "nx-design.css"
+    "nx-design.css",
+    "glass.css"
   ],
   "water-dispensers.html": [
     "style.css",
@@ -112,7 +122,8 @@
     "premium-pages.css",
     "hero-logo-colors.css",
     "a11y-contrast.css",
-    "nx-design.css"
+    "nx-design.css",
+    "glass.css"
   ],
   "water-purification.html": [
     "style.css",
@@ -124,6 +135,7 @@
     "purification-flow.css",
     "hero-logo-colors.css",
     "a11y-contrast.css",
-    "nx-design.css"
+    "nx-design.css",
+    "glass.css"
   ]
 }

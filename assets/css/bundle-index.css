@@ -3314,3 +3314,140 @@ body footer .footer-grid > div:first-child .footer-legal{font-family:"Open Sans"
 }
 .premium-page main .price-disclaimer,.nx-price .price-disclaimer{font-size:13px!important;opacity:1!important;color:#5f4419!important;background:#f8eddd!important}
 .nx-price .price-disclaimer.price-confirmed,.premium-page main .price-disclaimer.price-confirmed{color:#e9fbfb!important;background:#0d5a6d!important}
+:root{
+--g-fill:rgba(255,255,255,.52);
+--g-fill-strong:rgba(255,255,255,.72);
+--g-edge:#ccdedf;
+--g-shadow:0 10px 34px rgba(8,47,64,.10),inset 0 1px 0 rgba(255,255,255,.9),inset 0 -1px 0 rgba(8,47,64,.04);
+--g-blur:blur(22px) saturate(170%);
+--g-dark-fill:rgba(255,255,255,.08);
+--g-dark-edge:rgba(255,255,255,.18);
+}
+body main .nx-section:not(.nx-why),
+body main .nx-factband,
+body main .learn-section:not(.ro-focus){
+background:
+radial-gradient(520px 380px at 8% 18%,rgba(155,224,225,.55),transparent 70%),
+radial-gradient(620px 460px at 92% 78%,rgba(0,143,202,.14),transparent 70%),
+radial-gradient(420px 320px at 60% 0%,rgba(0,180,216,.12),transparent 70%),
+#f1f7f6!important}
+body main .nx-section:nth-of-type(even):not(.nx-why),
+body main .learn-section:nth-of-type(even):not(.ro-focus){
+background:
+radial-gradient(560px 420px at 88% 14%,rgba(155,224,225,.5),transparent 70%),
+radial-gradient(600px 440px at 6% 86%,rgba(8,117,220,.10),transparent 70%),
+#f4f9f8!important}
+body header{
+background:rgba(248,251,250,.9)!important;
+-webkit-backdrop-filter:var(--g-blur);backdrop-filter:var(--g-blur);
+border-bottom:1px solid rgba(255,255,255,.7)!important;
+box-shadow:0 6px 24px rgba(8,47,64,.07),inset 0 -1px 0 rgba(8,47,64,.05)!important}
+body .launch-notice{
+background:rgba(228,241,239,.6)!important;
+-webkit-backdrop-filter:var(--g-blur);backdrop-filter:var(--g-blur)}
+body .nx-tile,body .nx-steps li,body .nx-check-grid li,body .nx-plan,body .nx-product,
+body.page-our-shop .shop-card,body .nx-prose-body,
+body .nx-contact .form-card,body .nx-contact .map-box,
+body .nx-factband>*>*{
+background:var(--g-fill)!important;
+-webkit-backdrop-filter:var(--g-blur);backdrop-filter:var(--g-blur);
+border:1px solid var(--g-edge)!important;
+box-shadow:var(--g-shadow)!important}
+body .nx-tile:hover{box-shadow:0 18px 44px rgba(8,47,64,.14),inset 0 1px 0 rgba(255,255,255,.95)!important}
+body.page-our-shop .shop-img-wrap{background:rgba(255,255,255,.55)!important}
+body .nx-hero--light .nx-pill,
+body .nx-hero--light .nx-btn--ghost{
+background:var(--g-fill-strong)!important;
+-webkit-backdrop-filter:var(--g-blur);backdrop-filter:var(--g-blur);
+border-color:var(--g-edge)!important;
+box-shadow:0 4px 16px rgba(8,47,64,.08),inset 0 1px 0 #fff}
+body .nx-hero:not(.nx-hero--light) .nx-pill,
+body .nx-pagehead .nx-pill,
+body .nx-hero:not(.nx-hero--light) .nx-btn--ghost,
+body .nx-cta .nx-btn--ghost,
+body .nx-why article,body .nx-why li{
+background:var(--g-dark-fill)!important;
+-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%);
+border-color:var(--g-dark-edge)!important;
+box-shadow:inset 0 1px 0 rgba(255,255,255,.12)}
+body .nx-price-card{
+background:linear-gradient(160deg,rgba(13,90,109,.88),rgba(8,47,64,.92))!important;
+-webkit-backdrop-filter:var(--g-blur);backdrop-filter:var(--g-blur);
+border:1px solid rgba(255,255,255,.16);
+box-shadow:0 26px 50px rgba(8,47,64,.22),inset 0 1px 0 rgba(255,255,255,.18)!important}
+@media(max-width:900px){
+body header nav{background:rgba(248,251,250,.82)!important;-webkit-backdrop-filter:var(--g-blur);backdrop-filter:var(--g-blur)}
+}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+body header{background:#f8fbfa!important}
+body .nx-tile,body .nx-steps li,body .nx-check-grid li,body .nx-plan,body .nx-product,body.page-our-shop .shop-card,body .nx-prose-body,body .nx-contact .form-card,body .nx-contact .map-box{background:rgba(255,255,255,.9)!important}
+}
+@media(prefers-reduced-transparency:reduce){
+body header,body .launch-notice{background:#f8fbfa!important;backdrop-filter:none;-webkit-backdrop-filter:none}
+body .nx-tile,body .nx-steps li,body .nx-check-grid li,body .nx-plan,body .nx-product,body.page-our-shop .shop-card,body .nx-prose-body,body .nx-contact .form-card,body .nx-contact .map-box{background:#fff!important;backdrop-filter:none;-webkit-backdrop-filter:none}
+}
+body .nx-plan.nx-plan--mid{
+background:linear-gradient(160deg,rgba(13,90,109,.9),rgba(8,47,64,.94))!important;
+border-color:rgba(255,255,255,.16)!important;
+box-shadow:0 26px 50px rgba(8,47,64,.22),inset 0 1px 0 rgba(255,255,255,.18)!important}
+body main .nx-hero--light{background:#f1f7f6!important;border-bottom:0}
+body main .nx-hero:not(.nx-hero--light),
+body main .nx-pagehead,
+body main .learn-hero{background:#082f40!important;background-image:none!important}
+body .nx-label{letter-spacing:.02em;text-transform:none;font:600 15px/1.2 'Open Sans',sans-serif;color:#07566b}
+body .nx-label::before{display:none}
+body .nx-why .nx-label,body .nx-cta .nx-label,body .nx-price-card .nx-label,
+body .nx-hero:not(.nx-hero--light) .nx-label,body .nx-pagehead .nx-label{color:#9be0e1}
+body .nx-section h2,body .nx-cta h2{font-weight:700;letter-spacing:-.025em}
+body .nx-hero h1,body .nx-pagehead h1{font-weight:700;letter-spacing:-.035em}
+body .nx-section{padding:128px 0}
+body .nx-head{margin-bottom:60px}
+body .nx-head p,body .nx-sub,body .nx-lead{font-size:19px;line-height:1.6}
+body .nx-link{border-bottom:0;padding-bottom:0;font-weight:600;color:#07707f;margin-top:30px}
+body .nx-link span[aria-hidden]{font-size:1.25em;line-height:1;transition:transform .2s}
+body .nx-link:hover{text-decoration:underline;text-underline-offset:4px}
+body .nx-link:hover span[aria-hidden]{transform:translateX(3px)}
+body .nx-btn{min-height:48px;padding:0 24px;font-weight:600;letter-spacing:0}
+body .nx-btn:hover{transform:none;filter:brightness(1.04)}
+body .nx-tile,body .nx-plan,body .nx-product{border-radius:28px}
+@media (max-width:760px){
+body .nx-section{padding:84px 0}
+body .nx-head p,body .nx-sub,body .nx-lead{font-size:17px}
+}
+body main .nx-hero.nx-hero--ph{background:#c8f4f8!important;color:#082f40}
+.nx-hero--ph h1{color:#082f40!important}
+.nx-hero--ph h1 span{background:linear-gradient(100deg,#0865dc 0%,#007fb0 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:#0865dc!important}
+.nx-hero--ph .nx-lead{color:#1d4c5a!important}
+body .nx-hero--ph .nx-pill{background:rgba(255,255,255,.65)!important;border-color:#79dbe8!important;color:#082f40!important}
+body .nx-hero--ph .nx-pill i{background:#00c9ee;box-shadow:0 0 0 4px rgba(0,201,238,.2)}
+body .nx-hero--ph .nx-btn--aqua{background:#082f40!important;color:#fff!important}
+body .nx-hero--ph .nx-btn--ghost{background:rgba(255,255,255,.65)!important;border-color:#79dbe8!important;color:#082f40!important}
+.nx-grad{background:linear-gradient(100deg,#0865dc 0%,#007fb0 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#0865dc}
+.nx-why .nx-grad,.nx-cta .nx-grad,.ro-focus .nx-grad{background-image:linear-gradient(100deg,#5fb4ff 0%,#00c9ee 55%,#9be0e1 100%);color:#5fb4ff}
+@media (forced-colors:active){.nx-grad,.nx-hero--ph h1 span{background:none!important;-webkit-text-fill-color:currentColor!important}}
+body .nx-hero--light .nx-btn--ghost,body .nx-btn--line{border:1.5px solid #a9c3c5!important}
+body .nx-hero--light .nx-btn--ghost:hover,body .nx-btn--line:hover{border-color:#07566b!important}
+body .nx-hero--light .nx-pill{border:1px solid #ccdedf!important}
+body .nx-hero:not(.nx-hero--light):not(.nx-hero--ph) .nx-btn--ghost,body .nx-cta .nx-btn--ghost{border:1.5px solid #4f7c88!important}
+body .nx-hero:not(.nx-hero--light):not(.nx-hero--ph) .nx-btn--ghost:hover,body .nx-cta .nx-btn--ghost:hover{border-color:#9be0e1!important}
+body main .nx-hero.nx-hero--ph .nx-btn--ghost{border:1.5px solid #5fc3d3!important}
+body main .nx-hero.nx-hero--ph .nx-pill{border:1px solid #79dbe8!important}
+body .nx-why article,body .nx-why li{border:1px solid rgba(255,255,255,.22)!important}
+body main .nx-hero.nx-hero--teal{background:#07566b!important;background-image:none!important;color:#effafa}
+body main .nx-hero.nx-hero--teal .nx-lead{color:#d3ecef!important}
+body main .nx-hero.nx-hero--teal .nx-pill{background:rgba(255,255,255,.1)!important;border:1px solid rgba(255,255,255,.35)!important;color:#effafa!important}
+body main .nx-hero.nx-hero--teal .nx-btn--ghost{background:rgba(255,255,255,.08)!important;border:1.5px solid rgba(255,255,255,.55)!important;color:#fff!important}
+body main .nx-hero.nx-hero--teal .nx-btn--ghost:hover{border-color:#9be0e1!important}
+body main .nx-hero.nx-hero--teal h1 span{background-image:linear-gradient(100deg,#8fd0ff 0%,#5fe3f2 55%,#b9eeee 100%)!important;color:#8fd0ff!important}
+body main .nx-hero.nx-hero--teal .nx-founder-caption,body main .nx-hero.nx-hero--teal .nx-founder-caption *{color:#effafa}
+body main .nx-hero.nx-hero--teal .nx-founder-caption .nx-label{color:#9be0e1!important}
+body main .nx-hero.nx-hero--stone{background:#ece6dc!important;background-image:none!important;color:#082f40}
+body main .nx-hero.nx-hero--stone h1{color:#082f40!important}
+body main .nx-hero.nx-hero--stone h1 span{background-image:linear-gradient(100deg,#0865dc 0%,#007fb0 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:#0865dc!important}
+body main .nx-hero.nx-hero--stone .nx-lead{color:#3d4f55!important}
+body main .nx-hero.nx-hero--stone .nx-pill{background:#fff!important;border:1px solid #d6cdbf!important;color:#082f40!important}
+body main .nx-hero.nx-hero--stone .nx-btn--aqua{background:#082f40!important;color:#fff!important}
+body main .nx-hero.nx-hero--stone .nx-btn--ghost{background:#fff!important;border:1.5px solid #cbbfae!important;color:#082f40!important}
+body main .nx-hero.nx-hero--stone .nx-btn--ghost:hover{border-color:#082f40!important}
+body main .nx-hero.nx-hero--stone .nx-founder-caption h2{color:#082f40!important}
+body main .nx-hero.nx-hero--stone .nx-founder-caption .nx-label,body main .nx-hero.nx-hero--stone .nx-founder-caption .nx-role{color:#07566b!important}
