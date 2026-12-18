@@ -39,7 +39,8 @@ test('Displayed prices match the agreed placeholders and each carries a qualific
     'water-dispensers.html': ['1,999.99', '2,499.99', '2,999.99']
   };
   for (const [page, prices] of Object.entries(expected)) {
-    const html = fs.readFileSync(path.join(root, page), 'utf8');
+    // 'card from R30' is the card-payment minimum (Themba, 18 Dec 2026), not a product price.
+    const html = fs.readFileSync(path.join(root, page), 'utf8').replace(/card from R30/g, 'card from thirty rand');
     assert.deepEqual([...html.matchAll(/\bR([\d,.]+)/g)].map(m => m[1]), prices, page);
     const label = /Placeholder price · later phase, not yet costed/g;
     // The R2.00/L refill price is confirmed (Themba, 18 Dec 2026); index.html shows it without a label.
