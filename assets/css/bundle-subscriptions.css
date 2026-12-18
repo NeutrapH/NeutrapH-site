@@ -3603,8 +3603,6 @@ body main .nx-hero--light{background:#f1f7f6!important;border-bottom:0}
 body main .nx-hero:not(.nx-hero--light),
 body main .nx-pagehead,
 body main .learn-hero{background:#082f40!important;background-image:none!important}
-body .nx-hero h1 span{background:none!important;-webkit-text-fill-color:currentColor!important;color:#9be0e1!important}
-body .nx-hero--light h1 span{color:#07566b!important}
 body .nx-label{letter-spacing:.02em;text-transform:none;font:600 15px/1.2 'Open Sans',sans-serif;color:#07566b}
 body .nx-label::before{display:none}
 body .nx-why .nx-label,body .nx-cta .nx-label,body .nx-price-card .nx-label,
@@ -3625,3 +3623,14 @@ body .nx-tile,body .nx-plan,body .nx-product{border-radius:28px}
 body .nx-section{padding:84px 0}
 body .nx-head p,body .nx-sub,body .nx-lead{font-size:17px}
 }
+body main .nx-hero.nx-hero--ph{background:#00c9ee!important;color:#082f40}
+.nx-hero--ph h1{color:#082f40!important}
+.nx-hero--ph h1 span{background:linear-gradient(100deg,#082f40 0%,#0a52c4 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:#0a52c4!important}
+.nx-hero--ph .nx-lead{color:#082f40!important}
+body .nx-hero--ph .nx-pill{background:rgba(255,255,255,.55)!important;border-color:rgba(255,255,255,.8)!important;color:#082f40!important}
+body .nx-hero--ph .nx-pill i{background:#082f40;box-shadow:0 0 0 4px rgba(8,47,64,.15)}
+body .nx-hero--ph .nx-btn--aqua{background:#082f40!important;color:#fff!important}
+body .nx-hero--ph .nx-btn--ghost{background:rgba(255,255,255,.55)!important;border-color:rgba(255,255,255,.85)!important;color:#082f40!important}
+.nx-grad{background:linear-gradient(100deg,#0865dc 0%,#007fb0 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#0865dc}
+.nx-why .nx-grad,.nx-cta .nx-grad,.ro-focus .nx-grad{background-image:linear-gradient(100deg,#5fb4ff 0%,#00c9ee 55%,#9be0e1 100%);color:#5fb4ff}
+@media (forced-colors:active){.nx-grad,.nx-hero--ph h1 span{background:none!important;-webkit-text-fill-color:currentColor!important}}
