@@ -123,15 +123,15 @@ body .nx-tile,body .nx-plan,body .nx-product{border-radius:28px}
 }
 
 /* Round 3 (Themba, 18 Dec 2026): the colour-changing text stays, and some headers
-   use the bright cyan of the "pH" in the logo (#00c9ee) as one solid colour. */
-body main .nx-hero.nx-hero--ph{background:#00c9ee!important;color:#082f40}
+   use the pale cyan of the "pH" bubble in the logo (#c8f4f8) as one solid colour. */
+body main .nx-hero.nx-hero--ph{background:#c8f4f8!important;color:#082f40}
 .nx-hero--ph h1{color:#082f40!important}
-.nx-hero--ph h1 span{background:linear-gradient(100deg,#082f40 0%,#0a52c4 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:#0a52c4!important}
-.nx-hero--ph .nx-lead{color:#082f40!important}
-body .nx-hero--ph .nx-pill{background:rgba(255,255,255,.55)!important;border-color:rgba(255,255,255,.8)!important;color:#082f40!important}
-body .nx-hero--ph .nx-pill i{background:#082f40;box-shadow:0 0 0 4px rgba(8,47,64,.15)}
+.nx-hero--ph h1 span{background:linear-gradient(100deg,#0865dc 0%,#007fb0 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:#0865dc!important}
+.nx-hero--ph .nx-lead{color:#1d4c5a!important}
+body .nx-hero--ph .nx-pill{background:rgba(255,255,255,.65)!important;border-color:#79dbe8!important;color:#082f40!important}
+body .nx-hero--ph .nx-pill i{background:#00c9ee;box-shadow:0 0 0 4px rgba(0,201,238,.2)}
 body .nx-hero--ph .nx-btn--aqua{background:#082f40!important;color:#fff!important}
-body .nx-hero--ph .nx-btn--ghost{background:rgba(255,255,255,.55)!important;border-color:rgba(255,255,255,.85)!important;color:#082f40!important}
+body .nx-hero--ph .nx-btn--ghost{background:rgba(255,255,255,.65)!important;border-color:#79dbe8!important;color:#082f40!important}
 
 /* Colour-changing text in section headings */
 .nx-grad{background:linear-gradient(100deg,#0865dc 0%,#007fb0 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#0865dc}
