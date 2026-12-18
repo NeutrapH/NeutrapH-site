@@ -3304,7 +3304,6 @@ body footer .footer-grid > div:first-child .footer-legal{font-family:"Open Sans"
 --g-dark-fill:rgba(255,255,255,.08);
 --g-dark-edge:rgba(255,255,255,.18);
 }
-body main .nx-hero--light,
 body main .nx-section:not(.nx-why),
 body main .nx-factband,
 body main .learn-section:not(.ro-focus){
@@ -3372,3 +3371,29 @@ body .nx-plan.nx-plan--mid{
 background:linear-gradient(160deg,rgba(13,90,109,.9),rgba(8,47,64,.94))!important;
 border-color:rgba(255,255,255,.16)!important;
 box-shadow:0 26px 50px rgba(8,47,64,.22),inset 0 1px 0 rgba(255,255,255,.18)!important}
+body main .nx-hero--light{background:#f1f7f6!important;border-bottom:0}
+body main .nx-hero:not(.nx-hero--light),
+body main .nx-pagehead,
+body main .learn-hero{background:#082f40!important;background-image:none!important}
+body .nx-hero h1 span{background:none!important;-webkit-text-fill-color:currentColor!important;color:#9be0e1!important}
+body .nx-hero--light h1 span{color:#07566b!important}
+body .nx-label{letter-spacing:.02em;text-transform:none;font:600 15px/1.2 'Open Sans',sans-serif;color:#07566b}
+body .nx-label::before{display:none}
+body .nx-why .nx-label,body .nx-cta .nx-label,body .nx-price-card .nx-label,
+body .nx-hero:not(.nx-hero--light) .nx-label,body .nx-pagehead .nx-label{color:#9be0e1}
+body .nx-section h2,body .nx-cta h2{font-weight:700;letter-spacing:-.025em}
+body .nx-hero h1,body .nx-pagehead h1{font-weight:700;letter-spacing:-.035em}
+body .nx-section{padding:128px 0}
+body .nx-head{margin-bottom:60px}
+body .nx-head p,body .nx-sub,body .nx-lead{font-size:19px;line-height:1.6}
+body .nx-link{border-bottom:0;padding-bottom:0;font-weight:600;color:#07707f;margin-top:30px}
+body .nx-link span[aria-hidden]{font-size:1.25em;line-height:1;transition:transform .2s}
+body .nx-link:hover{text-decoration:underline;text-underline-offset:4px}
+body .nx-link:hover span[aria-hidden]{transform:translateX(3px)}
+body .nx-btn{min-height:48px;padding:0 24px;font-weight:600;letter-spacing:0}
+body .nx-btn:hover{transform:none;filter:brightness(1.04)}
+body .nx-tile,body .nx-plan,body .nx-product{border-radius:28px}
+@media (max-width:760px){
+body .nx-section{padding:84px 0}
+body .nx-head p,body .nx-sub,body .nx-lead{font-size:17px}
+}
