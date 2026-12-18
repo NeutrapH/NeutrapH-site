@@ -3411,6 +3411,6 @@ body .nx-hero--light .nx-btn--ghost:hover,body .nx-btn--line:hover{border-color:
 body .nx-hero--light .nx-pill{border:1px solid #ccdedf!important}
 body .nx-hero:not(.nx-hero--light):not(.nx-hero--ph) .nx-btn--ghost,body .nx-cta .nx-btn--ghost{border:1.5px solid #4f7c88!important}
 body .nx-hero:not(.nx-hero--light):not(.nx-hero--ph) .nx-btn--ghost:hover,body .nx-cta .nx-btn--ghost:hover{border-color:#9be0e1!important}
-body .nx-hero--ph .nx-btn--ghost{border:1.5px solid #5fc3d3!important}
-body .nx-hero--ph .nx-pill{border:1px solid #79dbe8!important}
+body main .nx-hero.nx-hero--ph .nx-btn--ghost{border:1.5px solid #5fc3d3!important}
+body main .nx-hero.nx-hero--ph .nx-pill{border:1px solid #79dbe8!important}
 body .nx-why article,body .nx-why li{border:1px solid rgba(255,255,255,.22)!important}
